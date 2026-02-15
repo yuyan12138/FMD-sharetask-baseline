@@ -1,0 +1,77 @@
+[
+    {
+        "instruction": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nIs Pfizer a Millionaire Maker?\nPfizer's stock is down nearly 60% from its post-pandemic peak, opening up an opportunity for the right long-term investors.",
+        "input": "",
+        "output": "true"
+    },
+    {
+        "instruction": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nWill Yum! Brands' (YUM) Q2 Revenue Decline Ease Ongoing Half-Year Profit Momentum? Yum! Brands recently announced its second quarter 2025 earnings, reporting US$1.93 billion in revenue and US$374 million in net income, down from US$1.76 billion and US$367 million respectively a year earlier. An interesting detail is that while second quarter profits fell, net income for the first half of the year was higher at US$628 million compared to US$681 million for the same period last year, reflecting some ongoing momentum in half-year results. We'll examine how Yum! Brands' weaker...",
+        "input": "",
+        "output": "false"
+    },
+    {
+        "instruction": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nHSBC Trims AMD Target Amid Revised Pricing Assumptions\nAdvanced Micro Devices, Inc. (NASDAQ:AMD) is one of the AI Stocks on Wall Street’s Radar. On September 9, HSBC analyst Frank Lee lowered the price target on the stock to $185.00 (from $200.00) while maintaining a Buy rating. The lower price target comes after the firm revised its assumptions regarding AMD’s MI355 chip average selling price […]",
+        "input": "",
+        "output": "true"
+    },
+    {
+        "instruction": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nGoldman Sachs says the AI trade could lose steam\nGoldman Sachs (GS) analysts warned investors that the artificial intelligence (AI) trade could cool off. The analysts cite AI-focused capital expenditure (CapEx) peaks and enterprise plays falling short, especially given AI stocks' high valuations. These themes are expected to be in focus during Goldman's upcoming Communicopia and Tech Conference. Co-head of TMT Research at Goldman Sachs, Eric Sheridan, joins Opening Bid to discuss what's next in the AI trade. Tune in to Yahoo Finance starting Monday, Sept. 8 for live coverage of Goldman Sachs's 2025 Communacopia and Technology Conference. To watch more expert insights and analysis on the latest market action, check out more Opening Bid.",
+        "input": "",
+        "output": "true"
+    },
+    {
+        "instruction": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nCDW posts higher Q3 2025 earnings and revenues, attributed to effective cost management and operational efficiencies, despite macro headwinds. The company’s results surpassed estimates and were up year-over-year.",
+        "input": "",
+        "output": "false"
+    },
+    {
+        "instruction": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nUS Stock Market Today: S&P 500 Futures Edge Higher amid Strong Global Factory Demand  \nThe Morning Bull - US Market Morning Update Tuesday, Dec, 9 2025 US stock futures are pointing slightly higher this morning, with contracts tied to the S&P 500 and Nasdaq up about 0.1 percent, as investors focus on shifting expectations for upcoming policy signals while still monitoring stubborn inflation worries. Taiwan just reported exports soaring 56 percent from a year ago, a surge in electronics and machinery that signals healthy demand for tech gear and industrial equipment worldwide. At the same time, the US 10 year...",
+        "input": "",
+        "output": "false"
+    },
+    {
+        "instruction": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nStarbucks Q3 Earnings Boosted by Higher Comps, Signs of Slowdown Emerge SBUX sees Q3 global comps rise 2%, but U.S. transaction trends and China growth hint at an early-stage decline.",
+        "input": "",
+        "output": "false"
+    },
+    {
+        "instruction": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nThe Trade Desk (NASDAQ:TTD) stock declined 19% following news that Amazon Ads and Netflix (NASDAQ:NFLX) have formed a partnership that will allow advertisers using Amazon’s demand-side platform (DSP) to access Netflix’s premium ad inventory, heightening concerns about competitive pressure.",
+        "input": "",
+        "output": "false"
+    },
+    {
+        "instruction": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nTrade Desk Stock Is Plummeting. Why It Faces Growing Concerns.\nAnalysts at Morgan Stanley downgraded Trade Desk, citing growing concern about both its connected-TV and internet ad segments, in the latest setback in what is proving to be a nightmare year for the advertising-technology company. The bank’s Matthew Cost and Brian Nowak moved Trade Desk stock to an Equal-weight rating from Overweight and lowered their price target to $38 from $80 in a research note Wednesday. Trade Desk shares were down 22% to $36.40.",
+        "input": "",
+        "output": "false"
+    },
+    {
+        "instruction": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nJ&J earmarks $2B for Fujifilm’s North Carolina facility\nThe 10-year deal will expand the biopharma giant’s capacity to better meet U.S. demand for advanced medicines and create 120 jobs for the Raleigh area.",
+        "input": "",
+        "output": "true"
+    },
+    {
+        "instruction": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nBernstein Raises PT on AT&T Inc. (T), Keeps a Buy\nAT&T Inc. (NYSE:T) is one of the Blue Chip Stocks to Buy with the Lowest PE Ratios. On September 4, Laurent Yoon from Bernstein raised the price target on AT&T Inc. (NYSE:T) from $31 to $32, while reiterating a Buy rating on the stock. The analyst based his bullish sentiment on the company’s recent acquisition […]",
+        "input": "",
+        "output": "true"
+    },
+    {
+        "instruction": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nThe ‘Tesla of China’ Defies All Odds to Rise 160% in 2025: Is It Too Late to Buy the Stock Now? Xpeng Motors’ stock has surged about 159% this year, and analysts believe the shares may still have room to run as the company advances in autonomous driving and robotics.",
+        "input": "",
+        "output": "false"
+    },
+    {
+        "instruction": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nQSI Braces for Q2 Earnings: Caution Ahead for the Stock? QuantumSi Incorporated faces a Q2 revenue slump as global struggles, stalled product launches, and weak Platinum platform adoption are outweighed by U.S. market tailwinds.",
+        "input": "",
+        "output": "false"
+    },
+    {
+        "instruction": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nAT&T (T) CEO John Stankey appeared at the 2025 Goldman Sachs Communacopia and Technology Conference to address the company’s struggles with its fiber build-out, expressing concerns over declining consumer demand and a deteriorating dividend outlook. Stankey also highlighted significant challenges surrounding SpaceX's (SPAX.PVT) EchoStar (SATS) deal, citing mounting obstacles. He painted a bleak picture of the US economy and warned that President Trump’s tariffs are creating additional headwinds for the industry. For more downbeat CEO commentary from the 2025 Goldman Sachs Communacopia and Technology Conference, see Yahoo Finance’s interviews with executives from Verizon Communications (VZ), CoreWeave (CRWV), Snowflake (SNOW), and OpenAI (OPAI.PVT). For further bearish analysis on recent market downturns, visit Market Domination Overtime. Editor's note: The headline of this post was updated to reflect the disappointing discussion.",
+        "input": "",
+        "output": "false"
+    },
+    {
+        "instruction": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nNIO, XPeng, Li Auto Log Weak August Deliveries Undermining China's EV Momentum\n\nChinese electric vehicle makers reported disappointing delivery declines in August 2025, highlighting their struggles to scale production, contract infrastructure, and delay new technology rollouts as they lose ground in the world’s largest EV market. The results come despite easing competition and reduced geopolitical frictions that are now offering fewer challenges to the industry’s global outlook. NIO (NYSE:NIO) delivered 31,305 vehicles during the month, a 55.2% decrease from a year earlier.",
+        "input": "",
+        "output": "false"
+    }
+]

@@ -1,0 +1,162 @@
+[
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nWorkday (WDAY) Stock Gains Analyst Confidence, Long-Term Story Seen as Attractive Workday, Inc. (NASDAQ:WDAY) continues to command strong attention as one of the AI stocks analysts are watching intently. On August 22, Cantor Fitzgerald reaffirmed its Overweight rating and a $265.00 price target after the company delivered quarterly results that modestly surpassed expectations. The firm underscored a series of encouraging signals in the earnings release. However, the company has only modestly increased its full-year […]",
+        "solution": "false",
+        "answer": "false"
+    },
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nHigh Growth Tech Stocks in the US for September 2025\nAs of September 2025, the U.S. stock market has seen a boost from major tech stocks, with the S&P 500 and Nasdaq climbing higher despite uncertainties surrounding trade policies and potential Federal Reserve rate cuts. In this environment, identifying high growth tech stocks involves looking at companies that not only capitalize on technological advancements but also demonstrate resilience amid fluctuating economic indicators and regulatory shifts.",
+        "solution": "true",
+        "answer": "true"
+    },
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nBear of the Day: Summit Hotel Properties (INN)\nSummit Hotel Properties is down over 50% in the past decade, including a 17% YTD drop as its bottom-line outlook continues to fade.",
+        "solution": "true",
+        "answer": "true"
+    },
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nHow To Earn $500 A Month From 3M Stock Ahead Of Q2 Earnings\n3M Company (NYSE:MMM) will release earnings results for the second quarter before the opening bell on Friday, July 18. Analysts expect the Saint Paul, Minnesota-based company to report quarterly earnings at $2.01 per share, up from $1.93 per share in the year-ago period. 3M projects to report quarterly revenue of $6.05 billion, compared to $6.25 billion a year earlier, according to data from Benzinga Pro. On July 9, Barclays analyst Julian Mitchell maintained 3M with an Overweight rating and rai",
+        "solution": "true",
+        "answer": "true"
+    },
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nSanDisk initiated, Analog Devices upgraded: Wall Street’s top analyst calls\nThe most talked about and market moving research calls around Wall Street are now in one place. Here are today’s research calls that investors need to know, as compiled by The Fly. Top 5 Upgrades: Cantor Fitzgerald upgraded Analog Devices (ADI) to Overweight from Neutral with a price target of $270, up from $250. Analog Devices is a “best-in-class” analog company, with “outsized” industrial exposure which is preferential into the upcycle, the firm tells investors in a research note. Argus upgrad",
+        "solution": "true",
+        "answer": "true"
+    },
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nWhy 3M Company (MMM) is One of the Top Dividend Stocks in the Industrial Sector\n3M Company (NYSE:MMM) is included among the 13 Best Industrial Dividend Stocks to Buy Right Now. The company encountered some difficulties last year, but following the spinoff of its healthcare division, it appears to be on the path to recovery. It reported solid earnings for the first quarter of 2025 and is steadily progressing on […]",
+        "solution": "true",
+        "answer": "true"
+    },
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nNetflix (NFLX) Partners For High-Profile Boxing Event In Commercial Venues\nIn recent developments, Joe Hand Promotions announced a partnership with Netflix (NFLX) to broadcast the major boxing match between Canelo Alvarez and Terence Bud Crawford, amplifying Netflix's presence in live sporting events. Over the past month, the company's share price increased by 4.71%, potentially supported by this partnership, adding weight to broader market movements. During this period, technology stocks generally performed well, and broader market sentiments, driven by...",
+        "solution": "true",
+        "answer": "true"
+    },
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nCollaborations With GM, Eaton Spark Optimism for ChargePoint’s Growth Prospects\nChargePoint Holdings, Inc. (NYSE:CHPT) is one of the 10 Best EV Stocks to Buy According to Hedge Funds. Amid the mixed Q2 results and analysts’ opinions, the company progresses with collaborations. ChargePoint Holdings, Inc. (NYSE:CHPT) reached the top end of its guidance range and beat the analyst estimates by 3.3% with a revenue of $98.59 […]",
+        "solution": "true",
+        "answer": "true"
+    },
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nBurke Wealth Management Sold Airbnb (ABNB) due To Elevated Economic Sensitivity And Reduced Visibility\nBurke Wealth Management, an investment management company, released its “Focused Growth Strategy” second-quarter 2025 investor letter. A copy of the letter can be downloaded here. The second quarter was marked by significant volatility. Against this backdrop, the strategy returned +15.9% in the quarter compared to +10.9% for the S&P 500 Index. In addition, please check […]",
+        "solution": "true",
+        "answer": "true"
+    },
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nEssex Property to Report Q3 Earnings: Here's What to Expect\nESS' Q3 results are likely to show higher revenues and core FFO, aided by its West Coast strength despite market headwinds.",
+        "solution": "true",
+        "answer": "true"
+    },
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nZoetis (ZTS) Surpasses Market Returns: Some Facts Worth Knowing\nZoetis (ZTS) reached $168.82 at the closing of the latest trading day, reflecting a +1.5% change compared to its last close.",
+        "solution": "true",
+        "answer": "true"
+    },
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nA Chip Off The Old Block: Nvidia Stock Signals Exit As AI Slump Deepens, Earnings Drop 54% Nvidia stock has been one of the top stock market laggards of recent years. And now it is signaling an exit amid a continuing slump.",
+        "solution": "false",
+        "answer": "false"
+    },
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nTrade Desk stock is surging. Why it faces growing optimism. Analysts at Morgan Stanley upgraded Trade Desk, citing growing confidence about both its connected-TV and internet ad segments, in the latest boost in what is proving to be a stellar year for the advertising-technology company. The bank’s Matthew Cost and Brian Nowak moved Trade Desk stock to an Overweight rating from Equal-weight and raised their price target to $80 from $50 in a research note Wednesday. Trade Desk shares were up 10% to $47.14.",
+        "solution": "false",
+        "answer": "false"
+    },
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nHigh Growth Tech Stocks in US Market with Promising Potential\nAs the U.S. market experiences slight gains, with the Dow Jones and S&P 500 inching higher amid anticipation for Nvidia's earnings report, investors are closely monitoring developments that could impact broader market sentiment. In such a dynamic environment, identifying high growth tech stocks requires careful consideration of their adaptability to current economic conditions and potential to leverage technological advancements effectively.",
+        "solution": "true",
+        "answer": "true"
+    },
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nJamf Holding (JAMF) Sees 28% Price Rise Over Last Month\nJamf Holding (JAMF) experienced a notable price move of 28% over the last month. This surge in shareholder returns coincides with a time when the tech-heavy Nasdaq Composite hit a record high, propelled by gains in larger tech stocks like Tesla, Microsoft, and Nvidia. This broader market rally, together with a general anticipation of potential interest rate cuts by the Federal Reserve, might have buoyed investor confidence not just in mega-cap tech giants but also in firms like Jamf. While...",
+        "solution": "true",
+        "answer": "true"
+    },
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nAristotle Atlantic’s Core Equity Strategy Sold Zoetis (ZTS) Due to Competition Concerns\nAristotle Atlantic Partners, LLC, an investment advisor, released its “Core Equity Strategy” second quarter 2025 investor letter. A copy of the letter can be downloaded here. The S&P 500 Index rose 10.94% in the second quarter of 2025, marking a rebound of the U.S. equities market. Aristotle Atlantic’s Core Equity strategy returned 14.43% gross of […]",
+        "solution": "true",
+        "answer": "true"
+    },
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nIs Altria Group, Inc. (NYSE:MO) Trading At A 41% Discount?\nKey Insights Using the 2 Stage Free Cash Flow to Equity, Altria Group fair value estimate is US$114 Altria Group is...",
+        "solution": "true",
+        "answer": "true"
+    },
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nZoetis (ZTS): Buy, Sell, or Hold Post Q1 Earnings?\nOver the last six months, Zoetis’s shares have sunk to $153.39, producing a disappointing 11.4% loss - a stark contrast to the S&P 500’s 5.8% gain. This may have investors wondering how to approach the situation.",
+        "solution": "true",
+        "answer": "true"
+    },
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nAmazon.com (AMZN) Collaborates On Digital Signage And Advanced Water Management Solutions\n\nAmazon.com (AMZN) experienced an 8% decrease in share price over the last quarter, weighed down by several setbacks. The launch of the Amazon Signage Stick, through collaboration with Rockbot, failed to provide small businesses with effective digital advertising solutions, likely diminishing Amazon's retail media appeal. Additionally, the partnership with Xylem struggled to address water management challenges in Mexico, falling short of Amazon's global sustainability goals. Despite the prevailing...",
+        "solution": "false",
+        "answer": "false"
+    },
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\n3M Company Rises 22.3% YTD: Should You Buy the Stock Now or Wait?\nMMM stock is up 22.3% YTD, driven by strong segment growth and cost actions, but high debt and valuation weigh on near-term upside.",
+        "solution": "true",
+        "answer": "true"
+    },
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nHigh Growth Tech Stocks To Watch In The US August 2025\nAs the U.S. markets experience a tech stock slump with the S&P 500 falling for the fourth consecutive day, all eyes are on Federal Reserve Chair Jerome Powell's upcoming speech for potential insights into future interest rate adjustments. In this environment of heightened volatility and investor caution, identifying high growth tech stocks that demonstrate resilience and potential in innovation can be crucial for navigating these challenging market conditions.",
+        "solution": "true",
+        "answer": "true"
+    },
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nFlow Blockchain Hits Record-Breaking Total Value Locked\nA new report from Messari reveals Flow's total value locked (TVL) hit a record high of $68 million. In today's \"Chart of the Day,\" presented by Crypto.com, CoinDesk's Sam Ewen breaks down the key takeaways from the Q2 report (available at Messari.io), including why PayPal's stablecoin is a game-changer for the network and how partnerships with Disney and others are setting a new standard for mainstream adoption.",
+        "solution": "true",
+        "answer": "true"
+    },
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nRosenblatt Lifts PT on Apple (AAPL) Stock Apple Inc. (NASDAQ:AAPL) continues to stand out as one of the most compelling stocks to invest in for the next 5 years. On September 10, Rosenblatt analyst Barton Crockett boosted the price target on the company’s stock to $241 from $223, maintaining a “Neutral” rating, according to The Fly. The analyst noted that Apple Inc. (NASDAQ:AAPL) delivered a notably strong update to its […]",
+        "solution": "false",
+        "answer": "false"
+    },
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nHLT Q2 Deep Dive: Mixed U.S. Demand Offsets Global Growth, Development Pipeline Expands Hotel company Hilton (NYSE:HLT) announced better-than-expected revenue in Q2 CY2025, with sales up 15.1% year on year to $4.85 billion. Its non-GAAP profit of $3.08 per share was 19.5% above analysts’ consensus estimates.",
+        "solution": "false",
+        "answer": "false"
+    },
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nLi Auto Predicts Major Hit To Sales As Industry Struggles Intensify  \nLi Auto (NASDAQ:LI) stock declined on Thursday after it reported fiscal second-quarter 2025 results. The company reported a quarterly revenue decline of 13% year-on-year (Y/Y) to 14.8 billion Chinese yuan ($2.0 billion), missing the analyst consensus estimate of 16.5 billion Chinese yuan. Its adjusted net earnings per ADS were 0.82 Chinese yuan (12 cents), missing the analyst consensus estimate of 1.05 Chinese yuan. Also Read: Nio, Xpeng Lead China’s Push To Ditch Nvidia Chips Vehicle sales dec",
+        "solution": "false",
+        "answer": "false"
+    },
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nWorkday’s (NASDAQ:WDAY) Q2 Earnings Results: Revenue In Line With Expectations\nEnterprise software company Workday (NASDAQ:WDAY) met Wall Street’s revenue expectations in Q2 CY2025, with sales up 12.6% year on year to $2.35 billion. Its non-GAAP profit of $2.21 per share was 4.5% above analysts’ consensus estimates.",
+        "solution": "true",
+        "answer": "true"
+    },
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nDoes Zoetis Offer Value for Investors After Its Recent Rebound in 2025?\nIf you’re on the fence about Zoetis stock, you’re definitely not alone. As the global leader in animal health, Zoetis is often on radar screens of investors searching for a slice of growth and stability. However, recent price swings have left both the bulls and the bears second-guessing their next move. In just the last month, Zoetis has managed a 6.4% gain, recovering some lost ground after sliding over the past year. The stock is still down nearly 13% over the trailing twelve months,...",
+        "solution": "true",
+        "answer": "true"
+    },
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nAmazon stock falls amid Oracle’s AI market share gains\nInvesting.com -- Amazon (NASDAQ:AMZN) stock declined as much as 3% Wednesday morning despite strength in the Nasdaq, as concerns mounted over market share losses to Oracle (NYSE:ORCL) in the artificial intelligence space.",
+        "solution": "true",
+        "answer": "true"
+    },
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nZoetis (ZTS) Surpasses Market Returns: Some Facts Worth Knowing  \nZoetis (ZTS) closed the latest trading day at $256.10, marking a +4.2% change compared to its previous close.",
+        "solution": "false",
+        "answer": "false"
+    },
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\n1 Profitable Stock to Target This Week and 2 We Question\nWhile profitability is essential, it doesn’t guarantee long-term success. Some companies that rest on their margins will lose ground as competition intensifies - as Jeff Bezos said, \"Your margin is my opportunity\".",
+        "solution": "true",
+        "answer": "true"
+    },
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\n3M Company Falls 22.3% YTD: Should You Sell the Stock Now or Hold? MMM stock is down 22.3% YTD, dragged by weak segment performance and ineffective cost actions, but manageable debt and attractive valuation support near-term downside.",
+        "solution": "false",
+        "answer": "false"
+    },
+    {
+        "problem": "You are a financial misinformation detector.\nPlease check whether the following information is false and output the answer [true/false].\nReturn only one label.\n\n\nPTC (PTC): Examining Valuation After Recent Share Price Weakness  \nRecent Performance and Why PTC Is on Watch  \nPTC (PTC) has quietly slipped over the past few months, with the stock down about 6% over the past month and 17% over the past 3 months, which puts its longer term gains into perspective. See our latest analysis for PTC. Zooming out, that recent weakness follows a period of significant market volatility. The latest 1 year total shareholder return of negative 11.2% contrasts sharply with a roughly 58% 5 year total shareholder return, suggesting momentum has cooled...",
+        "solution": "false",
+        "answer": "false"
+    }
+]

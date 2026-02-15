@@ -1,0 +1,60 @@
+# Model arguments
+model_name_or_path: /xxx/LLaMA-Factory/saves/qwen3-8b/full/misinfo_sft_baseline/checkpoint-x  # <--- TODO: Please replace this with the path of your saved SFT model
+model_revision: main
+torch_dtype: bfloat16
+attn_implementation: flash_attention_2
+
+# Data training arguments
+dataset_name: data/misinfo_rl_train.json
+dataset_prompt_column: problem
+#resume_from_checkpoint: data/Qwen3-8B-OpenR1-GRPO_balance_weightreward/checkpoint-54/
+
+# GRPO trainer config
+beta: 0.01
+bf16: true
+use_vllm: true
+vllm_device: auto
+vllm_gpu_memory_utilization: 0.3
+vllm_max_model_len: 24576
+vllm_dtype: "bf16"
+do_eval: false
+gradient_accumulation_steps: 128
+gradient_checkpointing: true
+gradient_checkpointing_kwargs:
+  use_reentrant: false
+hub_model_id: Qwen3-8b-OpenR1-misinfo
+hub_strategy: every_save
+learning_rate: 1.0e-06
+log_completions: true
+log_level: info
+logging_first_step: true
+logging_steps: 1
+logging_strategy: steps
+#lr_scheduler_type: cosine
+lr_scheduler_type: cosine_with_min_lr
+lr_scheduler_kwargs:
+  min_lr_rate: 0.1
+max_prompt_length: 24576
+max_completion_length: 8192
+max_steps: -1
+num_generations: 8
+num_train_epochs: 6
+output_dir: save/Qwen3-8B-OpenR1-misinfo
+overwrite_output_dir: true
+per_device_eval_batch_size: 2
+per_device_train_batch_size: 2
+push_to_hub: False
+report_to:
+- wandb
+reward_funcs:
+- accuracy
+- format
+reward_weights:
+- 1.0
+- 0.1
+save_strategy: "steps"
+save_steps: 14 
+save_total_limit: 4
+seed: 42
+warmup_ratio: 0.03
+temperature: 1
